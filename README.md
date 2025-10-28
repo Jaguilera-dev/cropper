@@ -1,0 +1,1 @@
+Cropper es un software que te permite recortar imágenes multiespectrales de tres capas, de forma manual o automática, a fin de que ahorres tiempo en la segmentación de la imagen para su procesamiento.
